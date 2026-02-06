@@ -1,0 +1,82 @@
+.input-wrapper {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-primary);
+    border-top: 1px solid var(--border-color);
+}
+
+.listening-indicator {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+    color: var(--accent-color);
+    background-color: rgba(187, 134, 252, 0.05);
+    /* very subtle hint */
+    text-align: center;
+    animation: fadein 0.3s ease;
+}
+
+@keyframes fadein {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.chat-input-container {
+    display: flex;
+    gap: 0.75rem;
+    padding: 1rem;
+    /* background handled by wrapper now */
+}
+
+.chat-input {
+    flex: 1;
+}
+
+.chat-submit-btn {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.mic-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.6rem;
+    border-radius: 50%;
+    background-color: var(--bg-tertiary);
+    color: var(--text-secondary);
+    transition: all 0.2s;
+    width: 44px;
+    height: 44px;
+    /* Ensure circular */
+}
+
+.mic-btn:hover {
+    background-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+.mic-btn.active {
+    background-color: rgba(255, 68, 68, 0.1);
+    color: #FF4444;
+    border: 1px solid rgba(255, 68, 68, 0.2);
+    animation: pulse-ring 1.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+@keyframes pulse-ring {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 68, 68, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 68, 68, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 68, 68, 0);
+    }
+}

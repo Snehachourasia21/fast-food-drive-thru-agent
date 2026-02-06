@@ -1,0 +1,61 @@
+.order-display-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: var(--bg-secondary);
+    border-left: 1px solid var(--border-color);
+    padding: 1.5rem;
+    overflow: hidden;
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.order-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.status-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    background-color: var(--bg-tertiary);
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+.status-badge.ordering {
+    color: var(--accent-color);
+    background: rgba(187, 134, 252, 0.1);
+    border: 1px solid rgba(187, 134, 252, 0.2);
+}
+
+.status-badge.confirmed {
+    color: var(--success-color);
+    background: rgba(3, 218, 198, 0.1);
+    border: 1px solid rgba(3, 218, 198, 0.2);
+}
+
+.json-viewer {
+    flex: 1;
+    background-color: #0d0d0d;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    overflow: auto;
+    border: 1px solid var(--border-color);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: #aab;
+}
+
+.json-viewer pre {
+    margin: 0;
+}
